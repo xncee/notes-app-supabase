@@ -12,9 +12,13 @@ Notes App is a simple note-taking app and a practice full stack project built wi
 
 ## Screenshots
 
-![mobile-light-mode-screenshots](src/assets/images/mobile-light.png)
+![mobile-light-mode-screenshots](docs/assets/images/mobile-light.png)
 
-![mobile-dark-mode-screenshots](src/assets/images/mobile-dark.png)
+![mobile-dark-mode-screenshots](docs/assets/images/mobile-dark.png)
+
+![desktop-light-mode-screenshot](docs/assets/images/desktop-light.png)
+
+![desktop-dark-mode-screenshot](docs/assets/images/desktop-dark.png)
 
 ---
 

@@ -12,12 +12,14 @@ import { Toaster } from "sonner";
 import OnboardingPage from "./pages/onboarding";
 import NewNotePage from "./pages/notes/new-note-page";
 import MainLayout from "./components/layouts/main-layout";
+import { Analytics } from "@vercel/analytics/next";
 
 function App() {
   return (
     <ThemeProvider>
       <AuthProvider>
         <div className="bg-[var(--color-background)]">
+          <Analytics />
           <Toaster dir="ltr" position="top-right" richColors />
           <Router>
             <Routes>

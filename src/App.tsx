@@ -12,7 +12,7 @@ import { Toaster } from "sonner";
 import OnboardingPage from "./pages/onboarding";
 import NewNotePage from "./pages/notes/new-note-page";
 import MainLayout from "./components/layouts/main-layout";
-import { Analytics } from "@vercel/analytics/next";
+import { Analytics } from "@vercel/analytics/react";
 
 function App() {
   return (

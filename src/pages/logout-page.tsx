@@ -1,5 +1,5 @@
-import { useAuth } from "@/context/auth-context";
-import { Navigate } from "react-router-dom";
+import { useAuth } from '@/context/auth-context';
+import { Navigate } from 'react-router-dom';
 
 export default function LogoutPage() {
     const { isAuth, logout } = useAuth();

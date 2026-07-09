@@ -14,29 +14,31 @@ const ThemeSwitcher = ({ ICON_SIZE }: { ICON_SIZE: number }) => {
 
     return (
         <DropdownMenu>
-            <DropdownMenuTrigger asChild>
-                <Button variant="ghost" size={'icon'}>
-                    {theme === 'light' ? (
-                        <Sun
-                            key="light"
-                            size={ICON_SIZE}
-                            className={'text-muted-foreground'}
-                        />
-                    ) : theme === 'dark' ? (
-                        <Moon
-                            key="dark"
-                            size={ICON_SIZE}
-                            className={'text-muted-foreground'}
-                        />
-                    ) : (
-                        <Laptop
-                            key="system"
-                            size={ICON_SIZE}
-                            className={'text-muted-foreground'}
-                        />
-                    )}
-                </Button>
-            </DropdownMenuTrigger>
+            <DropdownMenuTrigger
+                render={
+                    <Button variant="ghost" size={'icon'}>
+                        {theme === 'light' ? (
+                            <Sun
+                                key="light"
+                                size={ICON_SIZE}
+                                className={'text-muted-foreground'}
+                            />
+                        ) : theme === 'dark' ? (
+                            <Moon
+                                key="dark"
+                                size={ICON_SIZE}
+                                className={'text-muted-foreground'}
+                            />
+                        ) : (
+                            <Laptop
+                                key="system"
+                                size={ICON_SIZE}
+                                className={'text-muted-foreground'}
+                            />
+                        )}
+                    </Button>
+                }
+            />
             <DropdownMenuContent className="w-content" align="start">
                 <DropdownMenuRadioGroup
                     value={theme}

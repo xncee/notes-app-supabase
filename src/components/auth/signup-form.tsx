@@ -12,7 +12,7 @@ import { Label } from '@/components/ui/label';
 import { useState } from 'react';
 import { useAuth } from '@/context/auth-context';
 import { toast } from 'sonner';
-import { createUser } from '@/data/users/users';
+import { createUser } from '@/lib/api/users';
 
 export function SignUpForm({
     className,

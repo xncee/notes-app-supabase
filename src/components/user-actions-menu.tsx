@@ -15,9 +15,11 @@ export default function UserActionsMenu() {
 
     return (
         <DropdownMenu>
-            <DropdownMenuTrigger asChild>
-                <button className="bg-accent flex h-10 w-10 rounded-full"></button>
-            </DropdownMenuTrigger>
+            <DropdownMenuTrigger
+                render={
+                    <button className="bg-accent flex h-10 w-10 rounded-full" />
+                }
+            />
             <DropdownMenuContent className="w-content" align="end">
                 <DropdownMenuLabel className="text-muted-foreground">
                     {user?.email}

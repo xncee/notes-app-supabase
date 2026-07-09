@@ -9,7 +9,7 @@ import {
     CardTitle,
 } from '../ui/card';
 import { Label } from '../ui/label';
-import { createNote } from '@/data/notes/notes';
+import { createNote } from '@/lib/api/notes';
 import { Textarea } from '../ui/textarea';
 import { toast } from 'sonner';
 

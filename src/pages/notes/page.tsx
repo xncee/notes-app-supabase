@@ -2,7 +2,7 @@ import supabase from '@/lib/supabase/client';
 import { useEffect, useState } from 'react';
 import type { Note } from '@/lib/types';
 import NoteCard from '@/components/notes/note-card';
-import { getNotes } from '@/data/notes/notes';
+import { getNotes } from '@/lib/api/notes';
 import { NoteCardSkeleton } from '@/components/skeletons/note-card-skeleton';
 import { toast } from 'sonner';
 

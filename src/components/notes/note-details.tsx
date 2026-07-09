@@ -3,7 +3,7 @@ import { Card, CardContent, CardFooter, CardHeader } from '../ui/card';
 import { Button } from '../ui/button';
 import { Separator } from '../ui/separator';
 import { useEffect, useState } from 'react';
-import { deleteNote, updateNote } from '@/data/notes/notes';
+import { deleteNote, updateNote } from '@/lib/api/notes';
 import { toast } from 'sonner';
 import TextEditor from './text-editor';
 import { Trash2 } from 'lucide-react';

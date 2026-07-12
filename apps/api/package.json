@@ -10,12 +10,14 @@
         "db:generate": "drizzle-kit generate",
         "db:migrate": "drizzle-kit migrate",
         "db:push": "drizzle-kit push",
-        "db:studio": "drizzle-kit studio"
+        "db:studio": "drizzle-kit studio",
+        "auth:generate": "npx @better-auth/cli generate --output src/lib/db/schema/auth.ts"
     },
     "keywords": [],
     "author": "",
     "license": "ISC",
     "dependencies": {
+        "better-auth": "^1.6.23",
         "cors": "^2.8.6",
         "drizzle-orm": "^0.45.2",
         "express": "^5.2.1",
@@ -27,6 +29,7 @@
         "zod": "^4.4.3"
     },
     "devDependencies": {
+        "@better-auth/cli": "^1.4.21",
         "@types/cors": "^2.8.19",
         "@types/express": "^5.0.6",
         "@types/morgan": "^1.9.10",

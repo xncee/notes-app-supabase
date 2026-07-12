@@ -1,7 +1,7 @@
 import { Resend } from 'resend';
 import { FROM_ADDRESS, type EmailTransport } from '../transport.js';
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+const resend = new Resend(process.env.RESEND_API_KEY || 'resend-api-key');
 
 export const resendTransport: EmailTransport = {
     async send({ to, subject, html }) {

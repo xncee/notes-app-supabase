@@ -1,0 +1,9 @@
+logs
+*.log
+
+dist
+node_modules
+tmp
+
+.env*
+!.env.example

@@ -7,6 +7,7 @@
         "build": "tsc && tsc-alias",
         "start": "node dist/server.js",
         "dev": "tsx watch --env-file=.env src/server.ts",
+        "lint": "eslint . --max-warnings 0",
         "db:generate": "drizzle-kit generate",
         "db:migrate": "drizzle-kit migrate",
         "db:push": "drizzle-kit push",
@@ -23,6 +24,7 @@
         "express": "^5.2.1",
         "helmet": "^8.2.0",
         "morgan": "^1.11.0",
+        "nanoid": "^5.1.16",
         "nodemailer": "^9.0.3",
         "pg": "^8.22.0",
         "resend": "^6.17.2",
@@ -30,6 +32,7 @@
     },
     "devDependencies": {
         "@better-auth/cli": "^1.4.21",
+        "@repo/eslint-config": "workspace:*",
         "@types/cors": "^2.8.19",
         "@types/express": "^5.0.6",
         "@types/morgan": "^1.9.10",
@@ -38,6 +41,8 @@
         "@types/pg": "^8.20.0",
         "dotenv": "^17.4.2",
         "drizzle-kit": "^0.31.10",
+        "eslint": "^9.39.1",
+        "globals": "^16.5.0",
         "tsc-alias": "^1.9.0",
         "tsx": "^4.23.0",
         "typescript": "5.9.2"

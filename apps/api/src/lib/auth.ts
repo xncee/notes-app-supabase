@@ -8,6 +8,7 @@ import {
     sendVerificationEmail,
     sendInvitationEmail,
 } from './email/index.js';
+import { uniqueSlug } from './slug.js';
 
 const webUrl = process.env.WEB_URL ?? 'http://localhost:5173';
 
@@ -42,6 +43,22 @@ export const auth = betterAuth({
         sendOnSignUp: true,
     },
     socialProviders,
+    databaseHooks: {
+        user: {
+            create: {
+                after: async (user) => {
+                    // Auto create an Org on user signup
+                    await auth.api.createOrganization({
+                        body: {
+                            name: `${user.name}'s Organization`,
+                            slug: uniqueSlug(user.name),
+                            userId: user.id,
+                        },
+                    });
+                },
+            },
+        },
+    },
     plugins: [
         organization({
             teams: { enabled: true },

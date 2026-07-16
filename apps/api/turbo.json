@@ -1,0 +1,38 @@
+{
+    "$schema": "https://turborepo.dev/schema.json",
+    "extends": ["//"],
+    "tasks": {
+        "build": {
+            "env": [
+                "DATABASE_URL",
+                "BETTER_AUTH_SECRET",
+                "BETTER_AUTH_URL",
+                "WEB_URL",
+                "GOOGLE_CLIENT_ID",
+                "GOOGLE_CLIENT_SECRET",
+                "RESEND_API_KEY",
+                "FROM_EMAIL",
+                "SMTP_HOST",
+                "SMTP_PORT",
+                "PORT",
+                "NODE_ENV"
+            ]
+        },
+        "dev": {
+            "env": [
+                "DATABASE_URL",
+                "BETTER_AUTH_SECRET",
+                "BETTER_AUTH_URL",
+                "WEB_URL",
+                "GOOGLE_CLIENT_ID",
+                "GOOGLE_CLIENT_SECRET",
+                "RESEND_API_KEY",
+                "FROM_EMAIL",
+                "SMTP_HOST",
+                "SMTP_PORT",
+                "PORT",
+                "NODE_ENV"
+            ]
+        }
+    }
+}

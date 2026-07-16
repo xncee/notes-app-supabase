@@ -1,0 +1,29 @@
+services:
+    postgres:
+        image: postgres:16-alpine
+        restart: unless-stopped
+        environment:
+            POSTGRES_USER: notiy
+            POSTGRES_PASSWORD: notiy
+            POSTGRES_DB: notiy
+        ports:
+            - "5433:5432"
+        volumes:
+            - notiy_pgdata:/var/lib/postgresql/data
+        healthcheck:
+            test: ["CMD-SHELL", "pg_isready -U notiy -d notiy"]
+            interval: 5s
+            timeout: 5s
+            retries: 10
+
+    # Local SMTP for dev
+    # Web UI: http://localhost:8025
+    mailpit:
+        image: axllent/mailpit:latest
+        restart: unless-stopped
+        ports:
+            - "1025:1025" # SMTP
+            - "8025:8025" # web UI + REST API
+
+volumes:
+    notiy_pgdata:

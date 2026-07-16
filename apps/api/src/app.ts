@@ -20,7 +20,7 @@ app.use(loggerMiddleware);
 
 // Better Auth's handler needs the raw request body — it must be mounted
 // before express.json(), or the client hangs on pending requests forever.
-app.all('/api/auth/*splat', toNodeHandler(auth));
+app.all('/api/v1/auth/*splat', toNodeHandler(auth));
 
 app.use(express.json());
 app.use('/api/v1', router);
